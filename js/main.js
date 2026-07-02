@@ -62,8 +62,6 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 // ===========================
 const svcBtns    = document.querySelectorAll('.svc-icon-btn');
 const svcDetail  = document.getElementById('svcDetail');
-const svcComplete = document.getElementById('svcComplete');
-const svcCompleteText = document.getElementById('svcCompleteText');
 
 // 各サービスと対応要素のマッピング
 const serviceMap = {
@@ -97,10 +95,6 @@ svcBtns.forEach(btn => {
             detailEl.classList.add('visible');
         }
 
-        // 全部装備でComplete！
-        const isComplete = activeServices.size === 4;
-        svcComplete.classList.toggle('show', isComplete);
-        svcCompleteText.classList.toggle('show', isComplete);
     });
 });
 

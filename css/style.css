@@ -419,9 +419,19 @@ ul {
     padding: 0 40px;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 60px;
+    grid-template-rows: auto auto;
+    gap: 24px 60px;
     align-items: start;
 }
+
+/* デスクトップ：左カラム1行目 */
+.services__left  { grid-column: 1; grid-row: 1; }
+
+/* デスクトップ：右カラム、2行にまたがる */
+.services__right { grid-column: 2; grid-row: 1 / 3; }
+
+/* デスクトップ：左カラム2行目（画像の横に並ぶ） */
+.svc-detail      { grid-column: 1; grid-row: 2; }
 
 .services__title {
     font-size: clamp(1.4rem, 3vw, 2rem);
@@ -438,24 +448,30 @@ ul {
     margin-bottom: 32px;
 }
 
-/* サービスアイコンボタン（2×2グリッド） */
+/* サービスアイコンボタン：画像の下に横並び */
 .services__icon-btns {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 14px;
-    margin-top: 8px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 16px;
+    padding: 10px 14px;
+    background: white;
+    border-radius: 50px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+    border: 1.5px solid var(--border);
 }
 
 .svc-icon-btn {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 10px;
-    padding: 20px 12px;
-    border-radius: 14px;
-    background: white;
-    border: 2px solid var(--border);
-    font-size: 0.8rem;
+    gap: 5px;
+    padding: 8px 10px;
+    border-radius: 10px;
+    background: transparent;
+    border: 1.5px solid transparent;
+    font-size: 0.65rem;
     font-weight: 600;
     color: var(--text-light);
     font-family: var(--font-jp);
@@ -464,14 +480,14 @@ ul {
 }
 
 .svc-icon-btn__icon {
-    width: 44px;
-    height: 44px;
-    border-radius: 12px;
-    background: rgba(0,0,0,0.04);
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+    background: rgba(0, 0, 0, 0.05);
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 10px;
+    padding: 7px;
     color: var(--btn-color);
     transition: all var(--transition);
 }
@@ -482,10 +498,8 @@ ul {
 }
 
 .svc-icon-btn:hover {
-    border-color: var(--btn-color);
     color: var(--btn-color);
-    transform: translateY(-3px);
-    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    transform: translateY(-2px);
 }
 
 .svc-icon-btn:hover .svc-icon-btn__icon {
@@ -494,8 +508,6 @@ ul {
 }
 
 .svc-icon-btn.active {
-    border-color: var(--btn-color);
-    background: white;
     color: var(--btn-color);
 }
 
@@ -1131,13 +1143,15 @@ ul {
     /* Services */
     .services__inner {
         grid-template-columns: 1fr;
+        grid-template-rows: auto;
         padding: 0 24px;
-        gap: 40px;
+        gap: 32px;
     }
 
-    .services__right {
-        order: -1;
-    }
+    /* モバイルではgrid配置をリセットしてHTML順に流す */
+    .services__left  { grid-column: auto; grid-row: auto; }
+    .services__right { grid-column: auto; grid-row: auto; }
+    .svc-detail      { grid-column: auto; grid-row: auto; }
 
     .svc-character {
         max-width: 280px;
