@@ -363,6 +363,28 @@ ul {
     margin-top: 14px;
 }
 
+/* ABOUTページへのリンクボタン */
+.about__more-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 32px;
+    padding: 12px 28px;
+    border: 2px solid var(--black);
+    border-radius: 50px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--black);
+    letter-spacing: 0.04em;
+    transition: all var(--transition);
+}
+
+.about__more-btn:hover {
+    background: var(--black);
+    color: white;
+    transform: translateX(4px);
+}
+
 /* スキルアイコン一覧 */
 .about__skills {
     display: flex;

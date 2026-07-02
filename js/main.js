@@ -152,8 +152,8 @@ filterBtns.forEach(btn => {
 const contactForm   = document.getElementById('contactForm');
 const formSuccess   = document.getElementById('formSuccess');
 
-// Formspree経由で送信（非同期）
-contactForm.addEventListener('submit', async e => {
+// フォームが存在するページのみ実行（Aboutページでは不要）
+if (contactForm) contactForm.addEventListener('submit', async e => {
     e.preventDefault();
 
     const submitBtn = contactForm.querySelector('.form-submit');

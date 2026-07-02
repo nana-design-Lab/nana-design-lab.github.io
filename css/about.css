@@ -1,0 +1,792 @@
+/* ===========================
+   Aboutページ専用スタイル
+   =========================== */
+
+/* ページ全体のベース（ナビ分のパディング） */
+.about-page {
+    padding-top: 0;
+}
+
+/* ===========================
+   ナビ（Aboutページは常に白背景）
+   =========================== */
+.about-page .nav {
+    background: rgba(255, 255, 255, 0.98);
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+.about-page .nav__link {
+    color: #1e2247;
+}
+
+.about-page .nav__link.active {
+    color: #1e2247;
+    font-weight: 700;
+}
+
+/* アクティブ時は::afterで下線を固定表示（hoverと同じ仕組みで重複しない） */
+.about-page .nav__link.active::after {
+    width: 100%;
+}
+
+.about-page .nav__logo {
+    color: #1e2247;
+}
+
+.about-page .nav__hamburger span {
+    background: #1e2247;
+}
+
+/* ===========================
+   ヒーローセクション
+   =========================== */
+.ab-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 100vh;
+    padding-top: 80px;
+    overflow: hidden;
+    position: relative;
+    background: #fff;
+}
+
+.ab-hero__left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 48px 60px 80px;
+    z-index: 1;
+}
+
+.ab-hero__en {
+    font-family: 'Nunito', sans-serif;
+    font-size: clamp(48px, 6vw, 80px);
+    font-weight: 800;
+    color: #1e2247;
+    line-height: 1;
+    letter-spacing: 0.08em;
+    margin-bottom: 8px;
+}
+
+.ab-hero__sub {
+    font-size: 13px;
+    color: #888;
+    letter-spacing: 0.1em;
+    margin-bottom: 32px;
+    font-weight: 400;
+}
+
+.ab-hero__catch {
+    font-family: 'Yomogi', cursive;
+    font-size: clamp(22px, 2.8vw, 34px);
+    font-weight: 400;
+    color: #1e2247;
+    line-height: 1.7;
+    margin-bottom: 32px;
+}
+
+.ab-hero__text {
+    font-size: 14px;
+    color: #555;
+    line-height: 2;
+}
+
+/* ヒーロー右側：イラスト */
+.ab-hero__right {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f5f6fa;
+}
+
+.ab-hero__illust {
+    position: relative;
+    width: 380px;
+    max-width: 80%;
+}
+
+.ab-hero__img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ===========================
+   浮かぶアイコン（SVG）
+   =========================== */
+.ab-icon {
+    position: absolute;
+    animation: ab-float 4s ease-in-out infinite;
+}
+
+.ab-icon--bulb {
+    width: 52px;
+    top: 2%;
+    left: 0%;
+    animation-delay: 0s;
+}
+
+.ab-icon--flask {
+    width: 44px;
+    top: 5%;
+    right: 5%;
+    animation-delay: 0.8s;
+}
+
+.ab-icon--lens {
+    width: 50px;
+    top: 42%;
+    right: -6%;
+    animation-delay: 1.6s;
+}
+
+.ab-icon--tube {
+    width: 28px;
+    bottom: 20%;
+    right: 8%;
+    animation-delay: 0.4s;
+}
+
+.ab-icon--memo {
+    width: 46px;
+    bottom: 18%;
+    left: 2%;
+    animation-delay: 1.2s;
+}
+
+.ab-bubble {
+    position: absolute;
+    animation: ab-float 3s ease-in-out infinite;
+}
+
+.ab-bubble--1 {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid #1e2247;
+    background: transparent;
+    top: 30%;
+    left: -4%;
+    animation-delay: 2s;
+}
+
+.ab-bubble--2 {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    border: 2px solid #1e2247;
+    background: transparent;
+    top: 20%;
+    left: 10%;
+    animation-delay: 2.5s;
+}
+
+@keyframes ab-float {
+    0%, 100% { transform: translateY(0); }
+    50%       { transform: translateY(-10px); }
+}
+
+/* スクロールインジケーター */
+.ab-hero__scroll {
+    position: absolute;
+    bottom: 32px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    z-index: 2;
+}
+
+.ab-hero__scroll span {
+    font-family: 'Nunito', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: #999;
+    text-transform: uppercase;
+}
+
+.ab-hero__scroll-line {
+    width: 1px;
+    height: 40px;
+    background: linear-gradient(to bottom, #1e2247, transparent);
+    animation: scroll-line 1.5s ease-in-out infinite;
+}
+
+@keyframes scroll-line {
+    0%   { transform: scaleY(0); transform-origin: top; }
+    50%  { transform: scaleY(1); transform-origin: top; }
+    51%  { transform: scaleY(1); transform-origin: bottom; }
+    100% { transform: scaleY(0); transform-origin: bottom; }
+}
+
+/* ===========================
+   共通セクションスタイル
+   =========================== */
+.ab-section {
+    padding: 80px 0;
+}
+
+.ab-section--gray {
+    background: #f5f6fa;
+}
+
+.ab-section__inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* セクションヘッダー（番号＋タイトル） */
+.ab-section__head {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 56px;
+}
+
+.ab-num {
+    font-family: 'Nunito', sans-serif;
+    font-size: clamp(48px, 6vw, 72px);
+    font-weight: 800;
+    color: #e8eaf0;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.ab-section__title {
+    font-family: 'Nunito', sans-serif;
+    font-size: clamp(22px, 3vw, 32px);
+    font-weight: 800;
+    color: #1e2247;
+    margin-bottom: 4px;
+}
+
+.ab-section__sub {
+    font-size: 13px;
+    color: #888;
+    letter-spacing: 0.05em;
+}
+
+/* ===========================
+   01 Lab Philosophy
+   =========================== */
+.ab-philosophy {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+}
+
+.ab-philosophy__item {
+    background: #fff;
+    border-radius: 16px;
+    padding: 32px 28px;
+    border: 1px solid #e8eaf0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ab-philosophy__item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(30,34,71,0.08);
+}
+
+.ab-philosophy__icon {
+    width: 48px;
+    height: 48px;
+    color: #1e2247;
+    margin-bottom: 16px;
+}
+
+.ab-philosophy__icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.ab-philosophy__item h3 {
+    font-family: 'Nunito', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #888;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.ab-philosophy__catch {
+    font-family: 'M PLUS Rounded 1c', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e2247;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.ab-philosophy__text {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.9;
+}
+
+.ab-philosophy__list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.ab-philosophy__list li {
+    font-size: 14px;
+    color: #1e2247;
+    font-weight: 500;
+    padding-left: 16px;
+    position: relative;
+}
+
+.ab-philosophy__list li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: #888;
+    font-size: 12px;
+}
+
+/* ===========================
+   02 大切にしていること
+   =========================== */
+.ab-values {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.ab-value-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 32px 24px;
+    text-align: center;
+    border: 1px solid #e8eaf0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ab-value-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(30,34,71,0.08);
+}
+
+.ab-value-card__icon {
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 16px;
+    color: #1e2247;
+}
+
+.ab-value-card__icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.ab-value-card h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #1e2247;
+    margin-bottom: 12px;
+}
+
+.ab-value-card p {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.8;
+}
+
+/* ===========================
+   03 経歴
+   =========================== */
+.ab-history {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    position: relative;
+}
+
+/* 横のつなぎ線（タイムライン） */
+.ab-history::before {
+    content: '';
+    position: absolute;
+    top: 64px;
+    left: 12.5%;
+    right: 12.5%;
+    height: 2px;
+    border-top: 2px dashed #ccc;
+    z-index: 0;
+}
+
+.ab-history__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0 16px;
+    position: relative;
+}
+
+.ab-history__icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid #e8eaf0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #1e2247;
+    margin-bottom: 16px;
+    position: relative;
+    z-index: 1;
+}
+
+.ab-history__icon svg {
+    width: 32px;
+    height: 32px;
+}
+
+.ab-history__icon--char {
+    padding: 4px;
+    overflow: hidden;
+    background: #fff;
+    border: 2px solid #e8eaf0;
+}
+
+.ab-history__icon--char img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.ab-history__item h3 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1e2247;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.ab-history__item p {
+    font-size: 12px;
+    color: #666;
+    line-height: 1.7;
+}
+
+.ab-history__item--last h3 {
+    color: #1e2247;
+    font-size: 16px;
+}
+
+.ab-history__item--last h3::before {
+    content: '✦ ';
+    color: #f0a500;
+}
+
+/* ===========================
+   04 使用ツール
+   =========================== */
+.ab-tools {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.ab-tools__group {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.ab-tools__label {
+    flex-shrink: 0;
+    font-family: 'Nunito', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: #fff;
+    background: #1e2247;
+    border-radius: 20px;
+    padding: 6px 14px;
+    white-space: nowrap;
+    margin-top: 8px;
+    min-width: 80px;
+    text-align: center;
+}
+
+.ab-tools__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    flex: 1;
+}
+
+.ab-tool {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    text-align: center;
+}
+
+.ab-tool__icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Nunito', sans-serif;
+    font-size: 18px;
+    font-weight: 800;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.ab-tool__icon svg {
+    width: 28px;
+    height: 28px;
+}
+
+.ab-tool span {
+    font-size: 11px;
+    color: #555;
+    font-weight: 500;
+    line-height: 1.3;
+    text-align: center;
+}
+
+/* ===========================
+   CTA セクション
+   =========================== */
+.ab-cta {
+    background: #1e2247;
+    padding: 80px 40px;
+}
+
+.ab-cta__inner {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 120px 1fr auto;
+    align-items: center;
+    gap: 48px;
+}
+
+.ab-cta__illust svg {
+    width: 100px;
+    height: 120px;
+    opacity: 0.7;
+}
+
+.ab-cta__illust svg,
+.ab-cta__illust path,
+.ab-cta__illust line,
+.ab-cta__illust circle {
+    stroke: rgba(255,255,255,0.8);
+}
+
+.ab-cta__catch {
+    font-family: 'Yomogi', cursive;
+    font-size: clamp(20px, 2.5vw, 28px);
+    color: #fff;
+    font-weight: 400;
+    margin-bottom: 16px;
+    line-height: 1.5;
+}
+
+.ab-cta__text p {
+    font-size: 14px;
+    color: rgba(255,255,255,0.7);
+    line-height: 1.9;
+}
+
+.ab-cta__btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #fff;
+    color: #1e2247;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 16px 28px;
+    border-radius: 50px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.3s ease, transform 0.3s ease;
+    flex-shrink: 0;
+}
+
+.ab-cta__btn:hover {
+    background: #f0f2ff;
+    transform: translateX(4px);
+}
+
+/* ===========================
+   スクロールアニメーション
+   =========================== */
+.ab-fade {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.ab-fade.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.ab-fade--delay-1 { transition-delay: 0.1s; }
+.ab-fade--delay-2 { transition-delay: 0.2s; }
+.ab-fade--delay-3 { transition-delay: 0.3s; }
+.ab-fade--delay-4 { transition-delay: 0.4s; }
+
+/* ===========================
+   レスポンシブ（タブレット〜スマホ）
+   =========================== */
+@media (max-width: 900px) {
+    /* ヒーロー：縦並び */
+    .ab-hero {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        padding-top: 72px;
+    }
+
+    .ab-hero__left {
+        padding: 48px 24px 32px;
+        order: 2;
+    }
+
+    .ab-hero__right {
+        order: 1;
+        padding: 40px 24px;
+        min-height: 320px;
+    }
+
+    .ab-hero__illust {
+        width: 240px;
+    }
+
+    .ab-hero__scroll {
+        display: none;
+    }
+
+    /* Philosophy：2列 */
+    .ab-philosophy {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .ab-philosophy__item:last-child {
+        grid-column: span 2;
+    }
+
+    /* Values：2列 */
+    .ab-values {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* History：2列 */
+    .ab-history {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+    }
+
+    .ab-history::before {
+        display: none;
+    }
+
+    /* Tools */
+    .ab-tools__group {
+        flex-direction: column;
+    }
+
+    .ab-tools__grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    /* CTA */
+    .ab-cta__inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .ab-cta__illust {
+        display: none;
+    }
+
+    .ab-cta__btn {
+        justify-content: center;
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .ab-section__inner {
+        padding: 0 20px;
+    }
+
+    .ab-section {
+        padding: 56px 0;
+    }
+
+    .ab-hero__left {
+        padding: 32px 20px 24px;
+    }
+
+    /* Philosophy：1列 */
+    .ab-philosophy {
+        grid-template-columns: 1fr;
+    }
+
+    .ab-philosophy__item:last-child {
+        grid-column: auto;
+    }
+
+    /* Values：1列 */
+    .ab-values {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* History：1列 */
+    .ab-history {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    /* Tools */
+    .ab-tools__grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .ab-tool__icon {
+        width: 44px;
+        height: 44px;
+        font-size: 14px;
+    }
+
+    .ab-tool__icon svg {
+        width: 22px;
+        height: 22px;
+    }
+
+    .ab-cta {
+        padding: 56px 20px;
+    }
+
+    .ab-cta__inner {
+        gap: 24px;
+    }
+
+    .ab-cta__catch {
+        font-size: 22px;
+    }
+}
