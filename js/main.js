@@ -60,7 +60,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 // ===========================
 // サービスセクション：装備アニメーション
 // ===========================
-const svcBtns    = document.querySelectorAll('.svc-btn');
+const svcBtns    = document.querySelectorAll('.svc-icon-btn');
 const svcDetail  = document.getElementById('svcDetail');
 const svcComplete = document.getElementById('svcComplete');
 const svcCompleteText = document.getElementById('svcCompleteText');
@@ -87,14 +87,12 @@ svcBtns.forEach(btn => {
             // オフ：装備を外す
             activeServices.delete(service);
             btn.classList.remove('active');
-            btn.querySelector('.svc-btn__toggle').textContent = '○';
             hideEquip(equipEl);
             detailEl.classList.remove('visible');
         } else {
             // オン：装備する
             activeServices.add(service);
             btn.classList.add('active');
-            btn.querySelector('.svc-btn__toggle').textContent = '●';
             showEquip(equipEl);
             detailEl.classList.add('visible');
         }
