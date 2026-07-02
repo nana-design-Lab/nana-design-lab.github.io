@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nana design Lab | デジタルクリエイター</title>
+    <meta name="description" content="デザインも、発信も、仕組みも。nana design Labは、SNS運用・クリエイティブ・システム・業務サポートを組み合わせてあなたの事業をサポートします。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@300;400;500;700&family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ナビゲーション -->
+    <nav class="nav" id="nav">
+        <a href="#" class="nav__logo">nana design Lab</a>
+        <ul class="nav__menu" id="navMenu">
+            <li><a href="#about" class="nav__link">ABOUT</a></li>
+            <li><a href="#services" class="nav__link">SERVICES</a></li>
+            <li><a href="#works" class="nav__link">WORKS</a></li>
+            <li><a href="#contact" class="nav__link">CONTACT</a></li>
+        </ul>
+        <button class="nav__hamburger" id="hamburger" aria-label="メニューを開く">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- ヒーローセクション（紺背景） -->
+    <section class="hero">
+        <div class="hero__text">
+            <p class="hero__label">Digital Creator</p>
+            <h1 class="hero__catch">一緒に考え、<br>一緒につくる。</h1>
+            <p class="hero__sub">
+                デザインも、発信も、仕組みも。<br>
+                あなたの事業に合わせた<br>
+                クリエイティブをご提案します。
+            </p>
+            <a href="#contact" class="hero__btn">お問い合わせはこちら →</a>
+        </div>
+
+        <!-- キャラクター（実際のロゴ画像に差し替え可能） -->
+        <div class="hero__illust">
+            <svg class="hero__svg" viewBox="0 0 340 420" xmlns="http://www.w3.org/2000/svg">
+                <!-- 体 -->
+                <path d="M120 345 Q108 385 90 415 Q175 425 260 415 Q242 385 230 345 Z" fill="none" stroke="white" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <!-- 髪ウェーブ左 -->
+                <path d="M112 170 Q80 192 74 225 Q68 258 78 288 Q88 315 108 340" fill="none" stroke="white" stroke-width="7" stroke-linecap="round"/>
+                <!-- 髪ウェーブ右 -->
+                <path d="M228 170 Q260 192 266 225 Q272 258 262 288 Q252 315 232 340" fill="none" stroke="white" stroke-width="7" stroke-linecap="round"/>
+                <!-- 顔（円） -->
+                <circle cx="170" cy="185" r="82" fill="none" stroke="white" stroke-width="7"/>
+                <!-- 猫耳左 -->
+                <path d="M112 132 Q100 100 122 94 Q138 88 143 116" fill="none" stroke="white" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <!-- 猫耳右 -->
+                <path d="M228 132 Q240 100 218 94 Q202 88 197 116" fill="none" stroke="white" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <!-- 前髪横ライン -->
+                <path d="M108 148 Q138 130 170 127 Q202 130 232 148" fill="none" stroke="white" stroke-width="6" stroke-linecap="round"/>
+                <!-- 前髪の毛束 -->
+                <path d="M126 150 Q130 138 140 142" fill="none" stroke="white" stroke-width="5" stroke-linecap="round"/>
+                <!-- 目左（77風） -->
+                <path d="M140 175 L155 175 L148 194" fill="none" stroke="white" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <!-- 目右（77風） -->
+                <path d="M186 175 L201 175 L194 194" fill="none" stroke="white" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <!-- 口 -->
+                <path d="M156 215 Q170 227 184 215" fill="none" stroke="white" stroke-width="5" stroke-linecap="round"/>
+                <!-- 首 -->
+                <path d="M156 265 L156 288 Q170 298 184 288 L184 265" fill="none" stroke="white" stroke-width="5.5" stroke-linecap="round"/>
+                <!-- 肩ライン左 -->
+                <path d="M90 375 Q112 348 156 338" fill="none" stroke="white" stroke-width="6" stroke-linecap="round"/>
+                <!-- 肩ライン右 -->
+                <path d="M250 375 Q228 348 184 338" fill="none" stroke="white" stroke-width="6" stroke-linecap="round"/>
+            </svg>
+        </div>
+
+        <!-- スクロール誘導 -->
+        <div class="hero__scroll">
+            <span>scroll</span>
+            <div class="hero__scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- アバウトセクション -->
+    <section class="about" id="about">
+        <div class="about__inner">
+            <!-- アバウト用キャラクター（作業中ポーズ） -->
+            <div class="about__illust">
+                <svg class="about__svg" viewBox="0 0 310 400" xmlns="http://www.w3.org/2000/svg">
+                    <!-- ラップトップ台座 -->
+                    <rect x="50" y="338" width="210" height="14" rx="5" fill="none" stroke="#1e2247" stroke-width="4.5"/>
+                    <!-- ラップトップ画面 -->
+                    <rect x="68" y="285" width="174" height="56" rx="6" fill="none" stroke="#1e2247" stroke-width="4.5"/>
+                    <!-- ラップトップ画面内（線） -->
+                    <line x1="80" y1="300" x2="230" y2="300" stroke="#1e2247" stroke-width="2.5" stroke-dasharray="8,5"/>
+                    <line x1="80" y1="312" x2="200" y2="312" stroke="#1e2247" stroke-width="2.5" stroke-dasharray="8,5"/>
+                    <!-- 腕左 -->
+                    <path d="M95 315 Q75 320 65 335" fill="none" stroke="#1e2247" stroke-width="5.5" stroke-linecap="round"/>
+                    <!-- 腕右 -->
+                    <path d="M215 315 Q235 320 245 335" fill="none" stroke="#1e2247" stroke-width="5.5" stroke-linecap="round"/>
+                    <!-- 体 -->
+                    <path d="M98 290 Q88 330 72 360 L238 360 Q222 330 212 290 Z" fill="none" stroke="#1e2247" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <!-- 首 -->
+                    <path d="M142 245 L142 268 Q155 277 168 268 L168 245" fill="none" stroke="#1e2247" stroke-width="5" stroke-linecap="round"/>
+                    <!-- 髪ウェーブ左 -->
+                    <path d="M98 152 Q70 172 65 202 Q60 232 70 258 Q80 280 98 295" fill="none" stroke="#1e2247" stroke-width="6.5" stroke-linecap="round"/>
+                    <!-- 髪ウェーブ右 -->
+                    <path d="M212 152 Q240 172 245 202 Q250 232 240 258 Q230 280 212 295" fill="none" stroke="#1e2247" stroke-width="6.5" stroke-linecap="round"/>
+                    <!-- 顔 -->
+                    <circle cx="155" cy="168" r="75" fill="none" stroke="#1e2247" stroke-width="6.5"/>
+                    <!-- 猫耳左 -->
+                    <path d="M99 118 Q88 88 110 83 Q126 78 130 104" fill="none" stroke="#1e2247" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                    <!-- 猫耳右 -->
+                    <path d="M211 118 Q222 88 200 83 Q184 78 180 104" fill="none" stroke="#1e2247" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                    <!-- 前髪 -->
+                    <path d="M98 135 Q122 118 155 115 Q188 118 212 135" fill="none" stroke="#1e2247" stroke-width="5.5" stroke-linecap="round"/>
+                    <path d="M112 137 Q117 126 126 130" fill="none" stroke="#1e2247" stroke-width="4.5" stroke-linecap="round"/>
+                    <!-- 目左（77） -->
+                    <path d="M126 158 L140 158 L134 175" fill="none" stroke="#1e2247" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <!-- 目右（77） -->
+                    <path d="M172 158 L186 158 L180 175" fill="none" stroke="#1e2247" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <!-- 口（少し笑顔） -->
+                    <path d="M142 197 Q155 210 168 197" fill="none" stroke="#1e2247" stroke-width="4.5" stroke-linecap="round"/>
+                    <!-- コーヒーカップ（右下） -->
+                    <path d="M248 330 Q252 360 248 365 L278 365 Q274 360 278 330 Z" fill="none" stroke="#1e2247" stroke-width="4"/>
+                    <path d="M278 340 Q290 340 290 350 Q290 360 278 360" fill="none" stroke="#1e2247" stroke-width="3.5" stroke-linecap="round"/>
+                    <line x1="248" y1="330" x2="278" y2="330" stroke="#1e2247" stroke-width="4"/>
+                </svg>
+            </div>
+
+            <div class="about__content">
+                <div class="section-label">ABOUT</div>
+                <h2 class="about__title">一緒に考え、<br>一緒につくる。</h2>
+                <div class="about__text">
+                    <p>デザインは、見た目を整えるだけではありません。</p>
+                    <p>課題を整理して、伝えたいことを見つけ、最適な方法で届けること。</p>
+                    <p>nana design Labでは、SNS運用・Webデザイン・グラフィック・システムサポートまで、それぞれのスキルを組み合わせながら、あなたの事業に合ったクリエイティブをご提案します。</p>
+                    <p>「まず相談してみよう。」<br>そう思っていただける存在を目指しています。</p>
+                </div>
+                <!-- スキルアイコン一覧 -->
+                <div class="about__skills">
+                    <div class="about__skill" style="--skill-color: #ff85a1">
+                        <div class="about__skill-icon">
+                            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                                <rect x="9" y="3" width="14" height="26" rx="3"/>
+                                <line x1="13" y1="7" x2="19" y2="7"/>
+                                <circle cx="16" cy="24" r="1.5"/>
+                            </svg>
+                        </div>
+                        <span>SNS運用</span>
+                    </div>
+                    <div class="about__skill" style="--skill-color: #e85555">
+                        <div class="about__skill-icon">
+                            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                                <path d="M6 26 L10 18 L24 6 L26 8 L12 22 Z"/>
+                                <path d="M10 18 L14 22"/>
+                                <circle cx="25" cy="7" r="2"/>
+                            </svg>
+                        </div>
+                        <span>クリエイティブ</span>
+                    </div>
+                    <div class="about__skill" style="--skill-color: #8b5cf6">
+                        <div class="about__skill-icon">
+                            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                                <rect x="4" y="8" width="24" height="16" rx="2"/>
+                                <line x1="2" y1="24" x2="30" y2="24"/>
+                                <line x1="13" y1="28" x2="19" y2="28"/>
+                                <circle cx="16" cy="16" r="3"/>
+                            </svg>
+                        </div>
+                        <span>システム</span>
+                    </div>
+                    <div class="about__skill" style="--skill-color: #4a90e2">
+                        <div class="about__skill-icon">
+                            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                                <rect x="7" y="6" width="18" height="22" rx="2"/>
+                                <rect x="11" y="4" width="10" height="5" rx="1"/>
+                                <line x1="11" y1="15" x2="21" y2="15"/>
+                                <line x1="11" y1="19" x2="21" y2="19"/>
+                                <line x1="11" y1="23" x2="17" y2="23"/>
+                            </svg>
+                        </div>
+                        <span>業務サポート</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- サービスセクション -->
+    <section class="services" id="services">
+        <div class="services__inner">
+            <!-- 左：説明とボタン -->
+            <div class="services__left">
+                <div class="section-label">SERVICES</div>
+                <h2 class="services__title">クリックして、<br>スキルを装備。</h2>
+                <p class="services__desc">
+                    必要なスキルは、案件によって違います。<br>
+                    あなたの目的に合わせて、<br>
+                    最適な組み合わせをご提案します。
+                </p>
+
+                <!-- サービスボタン -->
+                <div class="services__btns">
+                    <button class="svc-btn" data-service="sns">
+                        <span class="svc-btn__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                                <rect x="5" y="2" width="14" height="20" rx="2"/>
+                                <line x1="9" y1="6" x2="15" y2="6"/>
+                                <circle cx="12" cy="17" r="1"/>
+                            </svg>
+                        </span>
+                        <span class="svc-btn__name">SNS運用</span>
+                        <span class="svc-btn__toggle">○</span>
+                    </button>
+                    <button class="svc-btn" data-service="creative">
+                        <span class="svc-btn__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                                <circle cx="12" cy="8" r="6"/>
+                                <path d="M12 14 Q8 14 6 18 Q10 20 14 20 Q18 20 18 18 Q16 14 12 14Z"/>
+                            </svg>
+                        </span>
+                        <span class="svc-btn__name">クリエイティブ</span>
+                        <span class="svc-btn__toggle">○</span>
+                    </button>
+                    <button class="svc-btn" data-service="system">
+                        <span class="svc-btn__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                                <rect x="2" y="6" width="20" height="13" rx="2"/>
+                                <line x1="1" y1="19" x2="23" y2="19"/>
+                                <line x1="9" y1="22" x2="15" y2="22"/>
+                            </svg>
+                        </span>
+                        <span class="svc-btn__name">システム</span>
+                        <span class="svc-btn__toggle">○</span>
+                    </button>
+                    <button class="svc-btn" data-service="support">
+                        <span class="svc-btn__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                                <rect x="6" y="4" width="13" height="17" rx="2"/>
+                                <rect x="9" y="2" width="7" height="4" rx="1"/>
+                                <line x1="9" y1="11" x2="16" y2="11"/>
+                                <line x1="9" y1="14" x2="16" y2="14"/>
+                                <line x1="9" y1="17" x2="13" y2="17"/>
+                            </svg>
+                        </span>
+                        <span class="svc-btn__name">業務サポート</span>
+                        <span class="svc-btn__toggle">○</span>
+                    </button>
+                </div>
+
+                <!-- 選択中のサービス説明 -->
+                <div class="svc-detail" id="svcDetail">
+                    <div class="svc-detail__item" id="detailSns">
+                        <p>知ってもらう、買ってもらう動線作りをサポートします。投稿・企画・分析まで一括対応。</p>
+                    </div>
+                    <div class="svc-detail__item" id="detailCreative">
+                        <p>Webデザイン、グラフィック、イラスト、動画編集など、幅広いクリエイティブで伝えます。</p>
+                    </div>
+                    <div class="svc-detail__item" id="detailSystem">
+                        <p>デザインだけでなく実装まで担当します。Webサイト・アプリ・自動化ツールなど対応可。</p>
+                    </div>
+                    <div class="svc-detail__item" id="detailSupport">
+                        <p>資料作成・メール対応・スケジュール管理など、業務の代行も受け付けています。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 右：キャラクターと装備アイテム -->
+            <div class="services__right">
+                <div class="svc-character-wrap">
+                    <!-- Complete! バッジ -->
+                    <div class="svc-complete" id="svcComplete">
+                        <span>✨ Complete!</span>
+                    </div>
+
+                    <svg class="svc-character" id="svcCharacter" viewBox="0 0 380 480" xmlns="http://www.w3.org/2000/svg">
+
+                        <!-- ベースキャラクター -->
+                        <g class="char-base">
+                            <!-- 体 -->
+                            <path d="M140 340 Q128 378 108 415 Q190 425 272 415 Q252 378 240 340 Z" fill="none" stroke="#1e2247" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <!-- 髪ウェーブ左 -->
+                            <path d="M130 175 Q100 197 94 228 Q88 260 98 290 Q108 315 128 340" fill="none" stroke="#1e2247" stroke-width="6.5" stroke-linecap="round"/>
+                            <!-- 髪ウェーブ右 -->
+                            <path d="M250 175 Q280 197 286 228 Q292 260 282 290 Q272 315 252 340" fill="none" stroke="#1e2247" stroke-width="6.5" stroke-linecap="round"/>
+                            <!-- 顔 -->
+                            <circle cx="190" cy="193" r="82" fill="none" stroke="#1e2247" stroke-width="6.5"/>
+                            <!-- 猫耳左 -->
+                            <path d="M130 140 Q118 106 140 100 Q157 95 162 123" fill="none" stroke="#1e2247" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                            <!-- 猫耳右 -->
+                            <path d="M250 140 Q262 106 240 100 Q223 95 218 123" fill="none" stroke="#1e2247" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                            <!-- 前髪横 -->
+                            <path d="M120 158 Q148 140 190 137 Q232 140 260 158" fill="none" stroke="#1e2247" stroke-width="6" stroke-linecap="round"/>
+                            <path d="M136 160 Q142 148 152 152" fill="none" stroke="#1e2247" stroke-width="4.5" stroke-linecap="round"/>
+                            <!-- 目左（77） -->
+                            <path d="M156 182 L171 182 L164 201" fill="none" stroke="#1e2247" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <!-- 目右（77） -->
+                            <path d="M210 182 L225 182 L218 201" fill="none" stroke="#1e2247" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <!-- 口 -->
+                            <path d="M175 222 Q190 235 205 222" fill="none" stroke="#1e2247" stroke-width="5" stroke-linecap="round"/>
+                            <!-- 首 -->
+                            <path d="M173 273 L173 296 Q190 307 207 296 L207 273" fill="none" stroke="#1e2247" stroke-width="5.5" stroke-linecap="round"/>
+                            <!-- 肩 -->
+                            <path d="M108 380 Q132 352 173 342" fill="none" stroke="#1e2247" stroke-width="5.5" stroke-linecap="round"/>
+                            <path d="M272 380 Q248 352 207 342" fill="none" stroke="#1e2247" stroke-width="5.5" stroke-linecap="round"/>
+                            <!-- 腕左 -->
+                            <path d="M128 362 Q100 370 85 390" fill="none" stroke="#1e2247" stroke-width="5" stroke-linecap="round"/>
+                            <!-- 腕右 -->
+                            <path d="M252 362 Q280 370 295 390" fill="none" stroke="#1e2247" stroke-width="5" stroke-linecap="round"/>
+                        </g>
+
+                        <!-- 装備①：ピンクのスマートフォン（左手） -->
+                        <g class="equip-item" id="equipSns" style="display:none">
+                            <rect x="52" y="368" width="46" height="78" rx="8" fill="#ffccd8" stroke="#ff85a1" stroke-width="3"/>
+                            <rect x="59" y="377" width="32" height="48" rx="3" fill="white" stroke="#ff85a1" stroke-width="1.5"/>
+                            <circle cx="75" cy="433" r="5" fill="#ff85a1"/>
+                            <!-- 画面のSNS風アイコン -->
+                            <rect x="63" y="381" width="10" height="10" rx="2" fill="#ff85a1"/>
+                            <rect x="77" y="381" width="10" height="10" rx="2" fill="#ffb3c6"/>
+                            <rect x="63" y="395" width="24" height="3" rx="1.5" fill="#ffccd8"/>
+                            <rect x="63" y="402" width="18" height="3" rx="1.5" fill="#ffccd8"/>
+                        </g>
+
+                        <!-- 装備②：赤のベレー帽 -->
+                        <g class="equip-item" id="equipCreative" style="display:none">
+                            <ellipse cx="190" cy="125" rx="72" ry="28" fill="#e85555" stroke="#c0392b" stroke-width="2.5"/>
+                            <ellipse cx="190" cy="112" rx="50" ry="30" fill="#e85555" stroke="#c0392b" stroke-width="2.5"/>
+                            <!-- ポンポン -->
+                            <circle cx="212" cy="100" r="9" fill="#c0392b" stroke="#a93226" stroke-width="1.5"/>
+                        </g>
+
+                        <!-- 装備③：紫のマックブック（ウサギロゴ） -->
+                        <g class="equip-item" id="equipSystem" style="display:none">
+                            <!-- キーボード台座 -->
+                            <rect x="118" y="398" width="164" height="15" rx="5" fill="#8b5cf6" stroke="#6d28d9" stroke-width="2.5"/>
+                            <!-- 画面部分 -->
+                            <rect x="126" y="346" width="148" height="55" rx="6" fill="#8b5cf6" stroke="#6d28d9" stroke-width="2.5"/>
+                            <!-- 画面の内側 -->
+                            <rect x="133" y="353" width="134" height="41" rx="3" fill="#c4b5fd"/>
+                            <!-- ウサギロゴ -->
+                            <circle cx="200" cy="371" r="9" fill="#6d28d9"/>
+                            <!-- ウサギの耳 -->
+                            <ellipse cx="195" cy="362" rx="3" ry="6" fill="#6d28d9"/>
+                            <ellipse cx="205" cy="362" rx="3" ry="6" fill="#6d28d9"/>
+                            <!-- ウサギの目 -->
+                            <circle cx="197" cy="372" r="1.5" fill="white"/>
+                            <circle cx="203" cy="372" r="1.5" fill="white"/>
+                        </g>
+
+                        <!-- 装備④：青のバインダー（右手） -->
+                        <g class="equip-item" id="equipSupport" style="display:none">
+                            <rect x="282" y="360" width="52" height="72" rx="5" fill="#60a5fa" stroke="#2563eb" stroke-width="2.5"/>
+                            <!-- クリップ -->
+                            <rect x="294" y="352" width="28" height="13" rx="4" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.5"/>
+                            <!-- ページの線 -->
+                            <line x1="291" y1="380" x2="326" y2="380" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+                            <line x1="291" y1="390" x2="326" y2="390" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+                            <line x1="291" y1="400" x2="326" y2="400" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+                            <line x1="291" y1="410" x2="314" y2="410" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+                        </g>
+
+                    </svg>
+
+                    <p class="svc-complete-text" id="svcCompleteText">すべてのスキルを装備しました！</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ワークスセクション -->
+    <section class="works" id="works">
+        <div class="works__inner">
+            <div class="works__header">
+                <div>
+                    <div class="section-label">WORKS</div>
+                    <h2 class="works__title">できあがるまでの過程も、大切に。</h2>
+                </div>
+                <a href="#" class="works__viewall">VIEW ALL →</a>
+            </div>
+
+            <!-- フィルターボタン -->
+            <div class="works__filter">
+                <button class="filter-btn active" data-filter="all">ALL</button>
+                <button class="filter-btn" data-filter="sns">SNS運用</button>
+                <button class="filter-btn" data-filter="creative">クリエイティブ</button>
+                <button class="filter-btn" data-filter="system">システム</button>
+                <button class="filter-btn" data-filter="support">業務サポート</button>
+            </div>
+
+            <!-- 作品カード（ダミー） -->
+            <div class="works__grid" id="worksGrid">
+                <article class="work-card" data-tags="sns creative">
+                    <div class="work-card__img" style="background: linear-gradient(135deg, #ffb3c6 0%, #ffd6e7 100%)">
+                        <div class="work-card__img-inner">
+                            <svg viewBox="0 0 80 80" fill="none" stroke="#ff85a1" stroke-width="3" stroke-linecap="round">
+                                <rect x="22" y="10" width="36" height="60" rx="6"/>
+                                <line x1="30" y1="18" x2="50" y2="18"/>
+                                <circle cx="40" cy="58" r="4"/>
+                                <rect x="28" y="26" width="24" height="20" rx="2"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="work-card__body">
+                        <h3 class="work-card__title">カフェのInstagram運用</h3>
+                        <div class="work-card__tags">
+                            <span class="tag tag--sns">SNS運用</span>
+                            <span class="tag tag--creative">クリエイティブ</span>
+                        </div>
+                        <a href="#" class="work-card__link">→</a>
+                    </div>
+                </article>
+
+                <article class="work-card" data-tags="creative system">
+                    <div class="work-card__img" style="background: linear-gradient(135deg, #c4b5fd 0%, #e0d9fc 100%)">
+                        <div class="work-card__img-inner">
+                            <svg viewBox="0 0 80 80" fill="none" stroke="#8b5cf6" stroke-width="3" stroke-linecap="round">
+                                <rect x="8" y="20" width="64" height="38" rx="4"/>
+                                <line x1="4" y1="58" x2="76" y2="58"/>
+                                <line x1="28" y1="64" x2="52" y2="64"/>
+                                <circle cx="40" cy="39" r="8"/>
+                                <path d="M34 39 L38 43 L46 35"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="work-card__body">
+                        <h3 class="work-card__title">美容サロンのWebサイト制作</h3>
+                        <div class="work-card__tags">
+                            <span class="tag tag--creative">クリエイティブ</span>
+                            <span class="tag tag--system">システム</span>
+                        </div>
+                        <a href="#" class="work-card__link">→</a>
+                    </div>
+                </article>
+
+                <article class="work-card" data-tags="support sns">
+                    <div class="work-card__img" style="background: linear-gradient(135deg, #93c5fd 0%, #dbeafe 100%)">
+                        <div class="work-card__img-inner">
+                            <svg viewBox="0 0 80 80" fill="none" stroke="#4a90e2" stroke-width="3" stroke-linecap="round">
+                                <rect x="20" y="14" width="40" height="52" rx="4"/>
+                                <rect x="28" y="10" width="24" height="9" rx="2"/>
+                                <line x1="28" y1="34" x2="52" y2="34"/>
+                                <line x1="28" y1="42" x2="52" y2="42"/>
+                                <line x1="28" y1="50" x2="42" y2="50"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="work-card__body">
+                        <h3 class="work-card__title">スタートアップの業務効率化支援</h3>
+                        <div class="work-card__tags">
+                            <span class="tag tag--support">業務サポート</span>
+                            <span class="tag tag--sns">SNS運用</span>
+                        </div>
+                        <a href="#" class="work-card__link">→</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- コンタクトセクション -->
+    <section class="contact" id="contact">
+        <div class="contact__inner">
+            <div class="section-label">CONTACT</div>
+            <h2 class="contact__title">まずはお気軽に<br>ご相談ください。</h2>
+            <p class="contact__desc">
+                デザインだけ、SNSだけ、Web制作だけでも大丈夫です。<br>
+                「こんなことお願いできる？」というご相談から歓迎しています。
+            </p>
+
+            <!-- お問い合わせフォーム -->
+            <!-- ※ Formspreeを使用。formspree.ioでアカウント作成後、IDを差し替えてください -->
+            <form class="contact-form" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">お名前 <span class="req">必須</span></label>
+                        <input type="text" id="name" name="name" required placeholder="山田 花子">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">メールアドレス <span class="req">必須</span></label>
+                        <input type="email" id="email" name="email" required placeholder="example@email.com">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">電話番号</label>
+                        <input type="tel" id="phone" name="phone" placeholder="090-0000-0000">
+                    </div>
+                    <div class="form-group">
+                        <label for="company">会社名・屋号</label>
+                        <input type="text" id="company" name="company" placeholder="株式会社〇〇（任意）">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>ご依頼の種類 <span class="req">必須</span></label>
+                    <div class="form-checks">
+                        <label class="form-check">
+                            <input type="checkbox" name="service" value="SNS運用">
+                            <span>SNS運用</span>
+                        </label>
+                        <label class="form-check">
+                            <input type="checkbox" name="service" value="クリエイティブ">
+                            <span>クリエイティブ</span>
+                        </label>
+                        <label class="form-check">
+                            <input type="checkbox" name="service" value="システム">
+                            <span>システム</span>
+                        </label>
+                        <label class="form-check">
+                            <input type="checkbox" name="service" value="業務サポート">
+                            <span>業務サポート</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="message">ご依頼内容・ご相談内容 <span class="req">必須</span></label>
+                    <textarea id="message" name="message" required rows="5" placeholder="どのようなことをお手伝いできますか？お気軽にご記入ください。"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="budget">予算のめやす</label>
+                    <select id="budget" name="budget">
+                        <option value="">選択してください</option>
+                        <option value="〜3万円">〜3万円</option>
+                        <option value="3〜10万円">3〜10万円</option>
+                        <option value="10〜30万円">10〜30万円</option>
+                        <option value="30万円〜">30万円〜</option>
+                        <option value="要相談">要相談</option>
+                    </select>
+                </div>
+                <button type="submit" class="form-submit">送信する →</button>
+            </form>
+
+            <!-- 送信完了メッセージ（JS制御） -->
+            <div class="form-success" id="formSuccess">
+                <div class="form-success__icon">✓</div>
+                <h3>送信が完了しました！</h3>
+                <p>お問い合わせありがとうございます。<br>2〜3営業日以内にご返信いたします。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="footer__inner">
+            <div class="footer__logo">nana design Lab</div>
+            <nav class="footer__sns">
+                <a href="https://x.com/nana_design_lab" target="_blank" rel="noopener noreferrer" aria-label="X（旧Twitter）">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.747l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                    </svg>
+                </a>
+                <a href="https://www.instagram.com/nana.design_lab" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5"/>
+                        <circle cx="12" cy="12" r="4"/>
+                        <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/>
+                    </svg>
+                </a>
+                <a href="https://note.com/nana_design_lab" target="_blank" rel="noopener noreferrer" aria-label="note">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M18.4 2H5.6A3.6 3.6 0 002 5.6v12.8A3.6 3.6 0 005.6 22h12.8a3.6 3.6 0 003.6-3.6V5.6A3.6 3.6 0 0018.4 2zM8 16.5a1.5 1.5 0 110-3 1.5 1.5 0 010 3zm8-6H8a1 1 0 010-2h8a1 1 0 010 2z"/>
+                    </svg>
+                </a>
+                <a href="https://lin.ee/9w95ztP" target="_blank" rel="noopener noreferrer" aria-label="LINE公式アカウント">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
+                    </svg>
+                </a>
+            </nav>
+        </div>
+        <div class="footer__bottom">
+            <p class="footer__tagline">Design. Create. Connect.</p>
+            <p class="footer__copy">© 2025 nana design Lab</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
